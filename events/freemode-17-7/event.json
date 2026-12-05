@@ -2,7 +2,7 @@
   "name": "Freemode 17/7",
   "displayName": "Freemode 2",
   "slug": "freemode-17-7",
-  "source": "freemode-17-7",
+  "source": "freemode-17-7/source",
   "status": "ready",
   "statusLabel": "Ready to publish",
   "publishIssues": [],
@@ -60,6 +60,43 @@
       "colorBody": 12844800,
       "colorFeet": 5570559,
       "skinUrl": "https://ddnet.org/skins/skin/community/whis.png"
+    }
+  ],
+  "missingSkins": [
+    {
+      "player": "дискодс",
+      "skin": null,
+      "reason": "player not found in the demos"
+    },
+    {
+      "player": "камушек",
+      "skin": null,
+      "reason": "player not found in the demos"
+    },
+    {
+      "player": "flopo4ka",
+      "skin": "kiri4k_1121212121",
+      "reason": "skin not found at any skin source"
+    },
+    {
+      "player": "Andrej(RUS)",
+      "skin": "aaaaaab",
+      "reason": "skin not found at any skin source"
+    },
+    {
+      "player": "IceTise",
+      "skin": "default_uhd",
+      "reason": "skin not found at any skin source"
+    },
+    {
+      "player": "[D] S.papa",
+      "skin": null,
+      "reason": "player not found in the demos"
+    },
+    {
+      "player": "战士-воин",
+      "skin": null,
+      "reason": "player not found in the demos"
     }
   ],
   "searchText": "freemode 17/7 deni 1 jetpuck jёtix ninjacat ninjapuck 1 ninjägö percent3 rocketpuck rocketpuck_lp tele3 •deni• texnonik ƥøţāť0co carrey texnonik ƥøţāť0co texnonik texnonik texnonik texnonik girlkitten :3c awas infern@l stepfunn mate108 hoco4ek vappy doubledipp дискодс bearr cache enbou камушек n0ez •deni• badise qiush rom4ik228epta cero дэлдэфoн foxyrttet1 43 vika2088 kaiden_slab? max13 flopo4ka paproninja aoaoaobka andrej(rus) carrey icetise flaundie s.papa [d] s.papa 战士-воин"

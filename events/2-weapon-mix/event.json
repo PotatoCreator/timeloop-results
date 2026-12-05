@@ -2,7 +2,7 @@
   "name": "2 Weapon Mix",
   "displayName": "2 Weapon Mix",
   "slug": "2-weapon-mix",
-  "source": "2-weapon-mix",
+  "source": "2-weapon-mix/source",
   "status": "ready",
   "statusLabel": "Ready to publish",
   "publishIssues": [],
@@ -99,6 +99,38 @@
       "colorBody": 1627003,
       "colorFeet": 9355775,
       "skinUrl": "https://ddnet.org/skins/skin/community/glow_contrastfox.png"
+    }
+  ],
+  "missingSkins": [
+    {
+      "player": "камушек",
+      "skin": null,
+      "reason": "player not found in the demos"
+    },
+    {
+      "player": "PaHDeRa",
+      "skin": "nanami_white",
+      "reason": "skin not found at any skin source"
+    },
+    {
+      "player": "ṜẮḾ",
+      "skin": null,
+      "reason": "player not found in the demos"
+    },
+    {
+      "player": "(...)",
+      "skin": null,
+      "reason": "player not found in the demos"
+    },
+    {
+      "player": "qwikly",
+      "skin": null,
+      "reason": "player not found in the demos"
+    },
+    {
+      "player": "WaterFall",
+      "skin": null,
+      "reason": "player not found in the demos"
     }
   ],
   "searchText": "2 weapon mix aimninja autoweapon jetpuck 2 jetpuckz jetpuckz2 lasertrigger loopypoopy shroket_1 shroket_2 ƥøţāť0co ƥøţāť0co texnonik texnonik texnonik ƥøţāť0co doubledipp texnonik texnonik generale43 markus777777 flaundie камушек hoco4ek tw1zenn cheto kot1k bearr rtweeeq doubledipp 那froxy愛 z1rx pahdera ciclop n0ez bladeefan ṝắḿ carrey shidzen me3rch (...) kosh'ka wee soplezuyka (1)altf4 altf4 ƥøţāť0co qwikly naotee waterfall"

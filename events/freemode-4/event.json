@@ -1,0 +1,73 @@
+{
+  "name": "Freemode 4",
+  "displayName": "Freemode 4",
+  "slug": "freemode-4",
+  "source": "freemode-4/source",
+  "status": "ready",
+  "statusLabel": "Ready to publish",
+  "publishIssues": [],
+  "runCount": 657,
+  "mapCount": 10,
+  "mapFileCount": 10,
+  "fullMapCount": 10,
+  "fallbackMapCount": 0,
+  "missingMapCount": 0,
+  "mapSourceStatus": "full",
+  "mapSourceCounts": {
+    "full": 10,
+    "embeddedFallback": 0,
+    "missing": 0,
+    "status": "full"
+  },
+  "bestRunCount": 10,
+  "missingVideoCount": 0,
+  "hasLeaderboard": true,
+  "skippedFiles": [],
+  "skippedLobbyFiles": [],
+  "excludedPlayers": [],
+  "excludedPlayerRunCount": 0,
+  "excludedPlayerFiles": [],
+  "playerAliasCount": 0,
+  "playerAliases": [],
+  "leaderboardSource": "Scoreboard.txt",
+  "podium": [
+    {
+      "rank": 1,
+      "player": "Жeлудь ✪",
+      "points": 155,
+      "skin": "cool_acorn",
+      "useCustomColor": false,
+      "colorBody": 65280,
+      "colorFeet": 16776960,
+      "skinUrl": "https://skins.ddstats.tw/cool_acorn.png"
+    },
+    {
+      "rank": 2,
+      "player": "mate108",
+      "points": 151,
+      "skin": "Graph",
+      "useCustomColor": true,
+      "colorBody": 0,
+      "colorFeet": 50,
+      "skinUrl": "https://ddnet.org/skins/skin/community/Graph.png"
+    },
+    {
+      "rank": 3,
+      "player": "palet23",
+      "points": 144,
+      "skin": "chicktinytee",
+      "useCustomColor": true,
+      "colorBody": 16776960,
+      "colorFeet": 255,
+      "skinUrl": "https://skins.ddstats.tw/chicktinytee.png"
+    }
+  ],
+  "missingSkins": [
+    {
+      "player": "lover tee",
+      "skin": "paniru_red",
+      "reason": "skin not found at any skin source"
+    }
+  ],
+  "searchText": "freemode 4 indalaser live meow my_balls pastas rochet shwinh taste unnamed_02 unnamed_03 what a jump! zhelud mate108 naotee texnonik ƥøţāť0co naotee ƥøţāť0co texnonik texnonik naotee жeлудь ✪ жeлудь ✪ mate108 palet23 markus777777 vappy hoco4ek nctos vavan4ik000 pretoni hstlyx<|>:re?? doubledipp horosh v3!nya~ carrey why alive? puchok cheto black xd lover tee zxclxv"
+}

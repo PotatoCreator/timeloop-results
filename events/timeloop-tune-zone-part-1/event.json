@@ -2,7 +2,7 @@
   "name": "Timeloop Tune Zone Part 1",
   "displayName": "Tune Zone Part 1",
   "slug": "timeloop-tune-zone-part-1",
-  "source": "TimeLoop Tune-zone Part 1",
+  "source": "timeloop-tune-zone-part-1/source",
   "status": "ready",
   "statusLabel": "Ready to publish",
   "publishIssues": [],
@@ -60,6 +60,23 @@
       "colorBody": 14698496,
       "colorFeet": 3080119,
       "skinUrl": "https://ddnet.org/skins/skin/community/RareClanTee.png"
+    }
+  ],
+  "missingSkins": [
+    {
+      "player": "puchok",
+      "skin": "G_keji",
+      "reason": "skin not found at any skin source"
+    },
+    {
+      "player": "сосопен",
+      "skin": null,
+      "reason": "player not found in the demos"
+    },
+    {
+      "player": "камушек",
+      "skin": null,
+      "reason": "player not found in the demos"
     }
   ],
   "searchText": "timeloop tune zone part 1 flaurium ilovekandiifloss kubikubi nugtohs penalty perkaset shotgunetune shotit shotune sosihuy tune_grenade_tex_2 tune_grenade_tex_4 flaundie psj_3 psj_3 wee wee psj_3 carrey wee chougune bender texnonik texnonik namzar ∜gŏłďēn flaundie psj_3 hoco4ek why?! bearr chougune pro_gaming1921 byfox puchok pretoni wood \"run\" shenfrush сосопен vavan4ik000 âƀoƀǜs bladeefan камушек carrey qwinq poip flopo4ka texnonik ƥøţāť0co"

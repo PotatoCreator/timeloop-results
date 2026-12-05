@@ -2,7 +2,7 @@
   "name": "Freemode 03102026",
   "displayName": "Freemode 3",
   "slug": "freemode-03102026",
-  "source": "Freemode 03102026",
+  "source": "freemode-03102026/source",
   "status": "ready",
   "statusLabel": "Ready to publish",
   "publishIssues": [],
@@ -39,7 +39,7 @@
       "useCustomColor": false,
       "colorBody": 65280,
       "colorFeet": 16776960,
-      "skinUrl": "https://ddnet.org/skins/skin/community/default.png"
+      "skinUrl": "https://skins.ddstats.tw/cool_acorn.png"
     },
     {
       "rank": 2,
@@ -49,7 +49,7 @@
       "useCustomColor": true,
       "colorBody": 10136157,
       "colorFeet": 14276095,
-      "skinUrl": "https://ddnet.org/skins/skin/community/default.png"
+      "skinUrl": "https://skins.ddstats.tw/00whis.png"
     },
     {
       "rank": 3,
@@ -60,6 +60,33 @@
       "colorBody": 2131596,
       "colorFeet": 16074239,
       "skinUrl": "https://ddnet.org/skins/skin/community/glow_cammo.png"
+    }
+  ],
+  "missingSkins": [
+    {
+      "player": "Джин",
+      "skin": null,
+      "reason": "player not found in the demos"
+    },
+    {
+      "player": "вуууууу",
+      "skin": null,
+      "reason": "player not found in the demos"
+    },
+    {
+      "player": "⌨",
+      "skin": null,
+      "reason": "player not found in the demos"
+    },
+    {
+      "player": "Огрызок",
+      "skin": null,
+      "reason": "player not found in the demos"
+    },
+    {
+      "player": "Hookiez",
+      "skin": "Veeedo USA reload233333",
+      "reason": "skin not found at any skin source"
     }
   ],
   "searchText": "freemode 03102026 handicapped iceskating hope mentmove open path shotgunrush_1 spiral swingin swingout wallpuck 1 weaponrush ƥøţāť0co ƥøţāť0co naotee ƥøţāť0co texnonik ƥøţāť0co ƥøţāť0co ƥøţāť0co texnonik carrey жeлудь ✪ namzar if i had a gun mizkibo mate108 markus777777 глuhomec wee джин 67 вуууууу ⌨ lander theaccurok poiklas11 огрызок zms ivanking000 resak djo байде carrey me3rch awized krea 1337mlgplayer hookiez naotee"

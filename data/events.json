@@ -1,9 +1,82 @@
 [
   {
+    "name": "Freemode 4",
+    "displayName": "Freemode 4",
+    "slug": "freemode-4",
+    "source": "freemode-4/source",
+    "status": "ready",
+    "statusLabel": "Ready to publish",
+    "publishIssues": [],
+    "runCount": 657,
+    "mapCount": 10,
+    "mapFileCount": 10,
+    "fullMapCount": 10,
+    "fallbackMapCount": 0,
+    "missingMapCount": 0,
+    "mapSourceStatus": "full",
+    "mapSourceCounts": {
+      "full": 10,
+      "embeddedFallback": 0,
+      "missing": 0,
+      "status": "full"
+    },
+    "bestRunCount": 10,
+    "missingVideoCount": 0,
+    "hasLeaderboard": true,
+    "skippedFiles": [],
+    "skippedLobbyFiles": [],
+    "excludedPlayers": [],
+    "excludedPlayerRunCount": 0,
+    "excludedPlayerFiles": [],
+    "playerAliasCount": 0,
+    "playerAliases": [],
+    "leaderboardSource": "Scoreboard.txt",
+    "podium": [
+      {
+        "rank": 1,
+        "player": "Жeлудь ✪",
+        "points": 155,
+        "skin": "cool_acorn",
+        "useCustomColor": false,
+        "colorBody": 65280,
+        "colorFeet": 16776960,
+        "skinUrl": "https://skins.ddstats.tw/cool_acorn.png"
+      },
+      {
+        "rank": 2,
+        "player": "mate108",
+        "points": 151,
+        "skin": "Graph",
+        "useCustomColor": true,
+        "colorBody": 0,
+        "colorFeet": 50,
+        "skinUrl": "https://ddnet.org/skins/skin/community/Graph.png"
+      },
+      {
+        "rank": 3,
+        "player": "palet23",
+        "points": 144,
+        "skin": "chicktinytee",
+        "useCustomColor": true,
+        "colorBody": 16776960,
+        "colorFeet": 255,
+        "skinUrl": "https://skins.ddstats.tw/chicktinytee.png"
+      }
+    ],
+    "missingSkins": [
+      {
+        "player": "lover tee",
+        "skin": "paniru_red",
+        "reason": "skin not found at any skin source"
+      }
+    ],
+    "searchText": "freemode 4 indalaser live meow my_balls pastas rochet shwinh taste unnamed_02 unnamed_03 what a jump! zhelud mate108 naotee texnonik ƥøţāť0co naotee ƥøţāť0co texnonik texnonik naotee жeлудь ✪ жeлудь ✪ mate108 palet23 markus777777 vappy hoco4ek nctos vavan4ik000 pretoni hstlyx<|>:re?? doubledipp horosh v3!nya~ carrey why alive? puchok cheto black xd lover tee zxclxv"
+  },
+  {
     "name": "Momentum",
     "displayName": "Momentum",
     "slug": "momentum",
-    "source": "momentum",
+    "source": "momentum/source",
     "status": "ready",
     "statusLabel": "Ready to publish",
     "publishIssues": [],
@@ -40,7 +113,7 @@
         "useCustomColor": true,
         "colorBody": 10136157,
         "colorFeet": 14276095,
-        "skinUrl": "https://ddnet.org/skins/skin/community/default.png"
+        "skinUrl": "https://skins.ddstats.tw/00whis.png"
       },
       {
         "rank": 2,
@@ -50,7 +123,7 @@
         "useCustomColor": true,
         "colorBody": 1441691,
         "colorFeet": 65535,
-        "skinUrl": "https://ddnet.org/skins/skin/community/default.png"
+        "skinUrl": "https://skins.ddstats.tw/bluenanami.png"
       },
       {
         "rank": 3,
@@ -63,13 +136,25 @@
         "skinUrl": "https://ddnet.org/skins/skin/community/Graph.png"
       }
     ],
+    "missingSkins": [
+      {
+        "player": "ᴍɪᴋɪ",
+        "skin": null,
+        "reason": "player not found in the demos"
+      },
+      {
+        "player": "us",
+        "skin": "Paniru_pink",
+        "reason": "skin not found at any skin source"
+      }
+    ],
     "searchText": "momentum a way ao6 blackout cranberry juice flygel hookindeed livefreeze_1 livefreeze_2 speedindeed texshot ƥøţāť0co mate108 ƥøţāť0co ƥøţāť0co ƥøţāť0co naotee texnonik texnonik naotee texnonik namzar mizkibo mate108 why?! hoco4ek1 vebrantium vappy kot1k kagelio adham vavan4ik000 manikoo ᴍɪᴋɪ leyzich keelo nctos texnonik badise hydra cheto zone •deni• us naotee"
   },
   {
     "name": "Freemode 03102026",
     "displayName": "Freemode 3",
     "slug": "freemode-03102026",
-    "source": "Freemode 03102026",
+    "source": "freemode-03102026/source",
     "status": "ready",
     "statusLabel": "Ready to publish",
     "publishIssues": [],
@@ -106,7 +191,7 @@
         "useCustomColor": false,
         "colorBody": 65280,
         "colorFeet": 16776960,
-        "skinUrl": "https://ddnet.org/skins/skin/community/default.png"
+        "skinUrl": "https://skins.ddstats.tw/cool_acorn.png"
       },
       {
         "rank": 2,
@@ -116,7 +201,7 @@
         "useCustomColor": true,
         "colorBody": 10136157,
         "colorFeet": 14276095,
-        "skinUrl": "https://ddnet.org/skins/skin/community/default.png"
+        "skinUrl": "https://skins.ddstats.tw/00whis.png"
       },
       {
         "rank": 3,
@@ -129,13 +214,40 @@
         "skinUrl": "https://ddnet.org/skins/skin/community/glow_cammo.png"
       }
     ],
+    "missingSkins": [
+      {
+        "player": "Джин",
+        "skin": null,
+        "reason": "player not found in the demos"
+      },
+      {
+        "player": "вуууууу",
+        "skin": null,
+        "reason": "player not found in the demos"
+      },
+      {
+        "player": "⌨",
+        "skin": null,
+        "reason": "player not found in the demos"
+      },
+      {
+        "player": "Огрызок",
+        "skin": null,
+        "reason": "player not found in the demos"
+      },
+      {
+        "player": "Hookiez",
+        "skin": "Veeedo USA reload233333",
+        "reason": "skin not found at any skin source"
+      }
+    ],
     "searchText": "freemode 03102026 handicapped iceskating hope mentmove open path shotgunrush_1 spiral swingin swingout wallpuck 1 weaponrush ƥøţāť0co ƥøţāť0co naotee ƥøţāť0co texnonik ƥøţāť0co ƥøţāť0co ƥøţāť0co texnonik carrey жeлудь ✪ namzar if i had a gun mizkibo mate108 markus777777 глuhomec wee джин 67 вуууууу ⌨ lander theaccurok poiklas11 огрызок zms ivanking000 resak djo байде carrey me3rch awized krea 1337mlgplayer hookiez naotee"
   },
   {
     "name": "2 Weapon Mix",
     "displayName": "2 Weapon Mix",
     "slug": "2-weapon-mix",
-    "source": "2-weapon-mix",
+    "source": "2-weapon-mix/source",
     "status": "ready",
     "statusLabel": "Ready to publish",
     "publishIssues": [],
@@ -234,13 +346,45 @@
         "skinUrl": "https://ddnet.org/skins/skin/community/glow_contrastfox.png"
       }
     ],
+    "missingSkins": [
+      {
+        "player": "камушек",
+        "skin": null,
+        "reason": "player not found in the demos"
+      },
+      {
+        "player": "PaHDeRa",
+        "skin": "nanami_white",
+        "reason": "skin not found at any skin source"
+      },
+      {
+        "player": "ṜẮḾ",
+        "skin": null,
+        "reason": "player not found in the demos"
+      },
+      {
+        "player": "(...)",
+        "skin": null,
+        "reason": "player not found in the demos"
+      },
+      {
+        "player": "qwikly",
+        "skin": null,
+        "reason": "player not found in the demos"
+      },
+      {
+        "player": "WaterFall",
+        "skin": null,
+        "reason": "player not found in the demos"
+      }
+    ],
     "searchText": "2 weapon mix aimninja autoweapon jetpuck 2 jetpuckz jetpuckz2 lasertrigger loopypoopy shroket_1 shroket_2 ƥøţāť0co ƥøţāť0co texnonik texnonik texnonik ƥøţāť0co doubledipp texnonik texnonik generale43 markus777777 flaundie камушек hoco4ek tw1zenn cheto kot1k bearr rtweeeq doubledipp 那froxy愛 z1rx pahdera ciclop n0ez bladeefan ṝắḿ carrey shidzen me3rch (...) kosh'ka wee soplezuyka (1)altf4 altf4 ƥøţāť0co qwikly naotee waterfall"
   },
   {
     "name": "Freemode 17/7",
     "displayName": "Freemode 2",
     "slug": "freemode-17-7",
-    "source": "freemode-17-7",
+    "source": "freemode-17-7/source",
     "status": "ready",
     "statusLabel": "Ready to publish",
     "publishIssues": [],
@@ -300,13 +444,50 @@
         "skinUrl": "https://ddnet.org/skins/skin/community/whis.png"
       }
     ],
+    "missingSkins": [
+      {
+        "player": "дискодс",
+        "skin": null,
+        "reason": "player not found in the demos"
+      },
+      {
+        "player": "камушек",
+        "skin": null,
+        "reason": "player not found in the demos"
+      },
+      {
+        "player": "flopo4ka",
+        "skin": "kiri4k_1121212121",
+        "reason": "skin not found at any skin source"
+      },
+      {
+        "player": "Andrej(RUS)",
+        "skin": "aaaaaab",
+        "reason": "skin not found at any skin source"
+      },
+      {
+        "player": "IceTise",
+        "skin": "default_uhd",
+        "reason": "skin not found at any skin source"
+      },
+      {
+        "player": "[D] S.papa",
+        "skin": null,
+        "reason": "player not found in the demos"
+      },
+      {
+        "player": "战士-воин",
+        "skin": null,
+        "reason": "player not found in the demos"
+      }
+    ],
     "searchText": "freemode 17/7 deni 1 jetpuck jёtix ninjacat ninjapuck 1 ninjägö percent3 rocketpuck rocketpuck_lp tele3 •deni• texnonik ƥøţāť0co carrey texnonik ƥøţāť0co texnonik texnonik texnonik texnonik girlkitten :3c awas infern@l stepfunn mate108 hoco4ek vappy doubledipp дискодс bearr cache enbou камушек n0ez •deni• badise qiush rom4ik228epta cero дэлдэфoн foxyrttet1 43 vika2088 kaiden_slab? max13 flopo4ka paproninja aoaoaobka andrej(rus) carrey icetise flaundie s.papa [d] s.papa 战士-воин"
   },
   {
     "name": "no stop",
     "displayName": "No stop",
     "slug": "no-stop",
-    "source": "no-stop",
+    "source": "no-stop/source",
     "status": "ready",
     "statusLabel": "Ready to publish",
     "publishIssues": [],
@@ -366,13 +547,30 @@
         "skinUrl": "https://ddnet.org/skins/skin/community/glow_contrastfox.png"
       }
     ],
+    "missingSkins": [
+      {
+        "player": "камушек",
+        "skin": null,
+        "reason": "player not found in the demos"
+      },
+      {
+        "player": "агуш0",
+        "skin": "depressed tee",
+        "reason": "skin not found at any skin source"
+      },
+      {
+        "player": "⌨",
+        "skin": null,
+        "reason": "player not found in the demos"
+      }
+    ],
     "searchText": "no stop beryö cheesy dustfall_1111 föret heärl kurdebober per percent4 swёrv ёrity ƥøţāť0co doubledipp texnonik ƥøţāť0co ƥøţāť0co chougune texnonik texnonik ƥøţāť0co ƥøţāť0co girlkitten :3c namzar atsuko mate108 камушек markus777777 stepfunn hoco4ek chujozo100x bearr cheto hojphy vappy gwendal alwaуs pro_gaming1921 卄匀爪k囗ik hstlyx<|>:re?? doubledipp chougune adham 67 •deni• carrey derz boomsy why alive? kandiifloss агуш0 uuuhh me3rch paola qwinq kinel tim ⌨ soplezuyka"
   },
   {
     "name": "Freemode",
     "displayName": "Freemode 1",
     "slug": "freemode",
-    "source": "freemode",
+    "source": "freemode/source",
     "status": "ready",
     "statusLabel": "Ready to publish",
     "publishIssues": [],
@@ -444,13 +642,45 @@
         "skinUrl": "https://ddnet.org/skins/skin/community/default.png"
       }
     ],
+    "missingSkins": [
+      {
+        "player": "бабачай",
+        "skin": null,
+        "reason": "player not found in the demos"
+      },
+      {
+        "player": "ОЛЕГКОФ",
+        "skin": null,
+        "reason": "player not found in the demos"
+      },
+      {
+        "player": "Andrej(RUS)",
+        "skin": "aaaaaab",
+        "reason": "skin not found at any skin source"
+      },
+      {
+        "player": "ByFox",
+        "skin": null,
+        "reason": "player not found in the demos"
+      },
+      {
+        "player": "Peace Duke",
+        "skin": "aaaaaab",
+        "reason": "skin not found at any skin source"
+      },
+      {
+        "player": "Z",
+        "skin": "sticker_nanami",
+        "reason": "skin not found at any skin source"
+      }
+    ],
     "searchText": "freemode 100 150 200 cut the time final i can't play with both hands kandiifloss_i_want_you luminous muzzle noobfilter olen poletel priletel simplesnail simpleteleport slippery floor swingy uletel weenade zaletel wee wee wee mate108 psj_3 psj_3 psj_3 pro_gaming1921 psj_3 wee quomy quomy quomy ♂s1mple♂ ♂s1mple♂ ƥøţāť0co wee quomy wee quomy namzar stepfunn mizkibo gruffudd бабачай bearr kosh'ka pro_gaming1921 mate108 aoaoaobka chougune onigiri tw1zenn hstlyx<|>:re?? quon sow z1rx олегкоф byg gans carrey andrej(rus) ˢᵉᵡxy miø •deni• paproninja quomy doubledipp gomer280 koik m09l6d0ur13ii бiня 15 chydesni nameless tee decided world ♂s1mple♂ zms byfox peace duke matodor z"
   },
   {
     "name": "Timeloop Tune Zone Part 2",
     "displayName": "Tune Zone Part 2",
     "slug": "timeloop-tune-zone-part-2",
-    "source": "TimeLoop Tune-zone Part 2",
+    "source": "timeloop-tune-zone-part-2/source",
     "status": "ready",
     "statusLabel": "Ready to publish",
     "publishIssues": [],
@@ -507,7 +737,29 @@
         "useCustomColor": false,
         "colorBody": 1900496,
         "colorFeet": 11468799,
-        "skinUrl": "https://ddnet.org/skins/skin/community/default.png"
+        "skinUrl": "https://skins.ddstats.tw/awesomeit.png"
+      }
+    ],
+    "missingSkins": [
+      {
+        "player": "puchok",
+        "skin": "G_keji",
+        "reason": "skin not found at any skin source"
+      },
+      {
+        "player": "ty4.",
+        "skin": "10chinesebop",
+        "reason": "skin not found at any skin source"
+      },
+      {
+        "player": "ЕБЛАН",
+        "skin": null,
+        "reason": "player not found in the demos"
+      },
+      {
+        "player": "me3rch",
+        "skin": "cammogreyfox",
+        "reason": "skin not found at any skin source"
       }
     ],
     "searchText": "timeloop tune zone part 2 30x30 amhin damkimamki dipite elastic explosion granadetune gravity reversed67 speedy strongloop tekcor tune_grenade_tex_1 tune_grenade_tex_3 psj_3 wee psj_3 psj_3 wee psj_3 carrey ƥøţāť0co wee wee wee wee texnonik texnonik hoco4ek kot1k altf4 flaundie wee nctos ƥøţāť0co bearr pro_gaming1921 byfox aoaoaobka puchok pretoni ty4. еблан sow vebrantium texnonik moluc quomy ♂s1mple♂ yana carrey i am stupid autistic tee me3rch markus777777 kto-to takoi... timopro zabor h20 derz flopo4ka"
@@ -516,7 +768,7 @@
     "name": "Timeloop Tune Zone Part 1",
     "displayName": "Tune Zone Part 1",
     "slug": "timeloop-tune-zone-part-1",
-    "source": "TimeLoop Tune-zone Part 1",
+    "source": "timeloop-tune-zone-part-1/source",
     "status": "ready",
     "statusLabel": "Ready to publish",
     "publishIssues": [],
@@ -574,6 +826,23 @@
         "colorBody": 14698496,
         "colorFeet": 3080119,
         "skinUrl": "https://ddnet.org/skins/skin/community/RareClanTee.png"
+      }
+    ],
+    "missingSkins": [
+      {
+        "player": "puchok",
+        "skin": "G_keji",
+        "reason": "skin not found at any skin source"
+      },
+      {
+        "player": "сосопен",
+        "skin": null,
+        "reason": "player not found in the demos"
+      },
+      {
+        "player": "камушек",
+        "skin": null,
+        "reason": "player not found in the demos"
       }
     ],
     "searchText": "timeloop tune zone part 1 flaurium ilovekandiifloss kubikubi nugtohs penalty perkaset shotgunetune shotit shotune sosihuy tune_grenade_tex_2 tune_grenade_tex_4 flaundie psj_3 psj_3 wee wee psj_3 carrey wee chougune bender texnonik texnonik namzar ∜gŏłďēn flaundie psj_3 hoco4ek why?! bearr chougune pro_gaming1921 byfox puchok pretoni wood \"run\" shenfrush сосопен vavan4ik000 âƀoƀǜs bladeefan камушек carrey qwinq poip flopo4ka texnonik ƥøţāť0co"

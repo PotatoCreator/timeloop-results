@@ -25,3 +25,7 @@ control_panel.defaults.json
 timeloop_studio*
 local_tools/.tiktok_work/
 local_tools/.tiktok/
+
+# Each event keeps all its raw files here (2+ GB of demos): on this PC only, never pushed
+events/*/source/
+votes.cfg

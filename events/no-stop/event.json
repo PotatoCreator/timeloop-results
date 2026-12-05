@@ -2,7 +2,7 @@
   "name": "no stop",
   "displayName": "No stop",
   "slug": "no-stop",
-  "source": "no-stop",
+  "source": "no-stop/source",
   "status": "ready",
   "statusLabel": "Ready to publish",
   "publishIssues": [],
@@ -60,6 +60,23 @@
       "colorBody": 65280,
       "colorFeet": 2227968,
       "skinUrl": "https://ddnet.org/skins/skin/community/glow_contrastfox.png"
+    }
+  ],
+  "missingSkins": [
+    {
+      "player": "камушек",
+      "skin": null,
+      "reason": "player not found in the demos"
+    },
+    {
+      "player": "агуш0",
+      "skin": "depressed tee",
+      "reason": "skin not found at any skin source"
+    },
+    {
+      "player": "⌨",
+      "skin": null,
+      "reason": "player not found in the demos"
     }
   ],
   "searchText": "no stop beryö cheesy dustfall_1111 föret heärl kurdebober per percent4 swёrv ёrity ƥøţāť0co doubledipp texnonik ƥøţāť0co ƥøţāť0co chougune texnonik texnonik ƥøţāť0co ƥøţāť0co girlkitten :3c namzar atsuko mate108 камушек markus777777 stepfunn hoco4ek chujozo100x bearr cheto hojphy vappy gwendal alwaуs pro_gaming1921 卄匀爪k囗ik hstlyx<|>:re?? doubledipp chougune adham 67 •deni• carrey derz boomsy why alive? kandiifloss агуш0 uuuhh me3rch paola qwinq kinel tim ⌨ soplezuyka"
