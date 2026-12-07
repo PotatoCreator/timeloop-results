@@ -388,7 +388,7 @@
     "status": "ready",
     "statusLabel": "Ready to publish",
     "publishIssues": [],
-    "runCount": 892,
+    "runCount": 891,
     "mapCount": 10,
     "mapFileCount": 10,
     "fullMapCount": 10,
@@ -416,7 +416,7 @@
       {
         "rank": 1,
         "player": "girlkitten :3c",
-        "points": 263,
+        "points": 264,
         "skin": "Boykisser",
         "useCustomColor": true,
         "colorBody": 14942125,
@@ -426,7 +426,7 @@
       {
         "rank": 2,
         "player": "Awas",
-        "points": 256,
+        "points": 249,
         "skin": "nanami_glow",
         "useCustomColor": true,
         "colorBody": 6147988,
@@ -436,7 +436,7 @@
       {
         "rank": 3,
         "player": "Infern@L",
-        "points": 243,
+        "points": 244,
         "skin": "whis",
         "useCustomColor": true,
         "colorBody": 12844800,
